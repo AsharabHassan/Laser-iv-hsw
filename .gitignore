@@ -9,3 +9,9 @@ playwright-report/
 test-results/
 .vercel
 *.tsbuildinfo
+
+# Lighthouse audit outputs
+lighthouse-*.html
+lighthouse-*.json
+lighthouse-desktop*
+lighthouse-mobile*
