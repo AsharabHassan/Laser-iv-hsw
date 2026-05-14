@@ -1,6 +1,8 @@
 import { z } from 'zod';
 
-const ukPhone = /^(?:\+44|0)(?:7\d{9}|[1-3]\d{8,9})$/;
+// Mobile: 07xxxxxxxxx (11 digits). Landline: 01/02/03 + 9 digits = 11 digits total.
+// +44 equivalents: strip leading 0, prepend +44.
+const ukPhone = /^(?:\+44|0)(?:7\d{9}|[1-3]\d{9})$/;
 
 export const leadSchema = z.object({
   name: z.string().trim().min(2, 'Please enter your name').max(80),
@@ -15,6 +17,7 @@ export const leadSchema = z.object({
 });
 
 export type Lead = z.infer<typeof leadSchema>;
+export type LeadInput = z.input<typeof leadSchema>;
 
 export function formatPhone(raw: string): string {
   const cleaned = raw.replace(/\s+/g, '');
