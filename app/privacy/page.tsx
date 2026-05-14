@@ -15,7 +15,7 @@ export default function Privacy() {
         Data retention: enquiry data is retained for up to 24 months unless you become a patient.
       </p>
       <p>To exercise your rights under UK GDPR, contact us at {site.email}.</p>
-      <p className="text-xs text-muted">This is a placeholder draft. Review with your DPO/solicitor before launch.</p>
+      <p className="text-xs text-gray-600">This is a placeholder draft. Review with your DPO/solicitor before launch.</p>
     </main>
   );
 }

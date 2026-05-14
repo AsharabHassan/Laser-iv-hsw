@@ -55,9 +55,9 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
 
   if (state === 'ok') {
     return (
-      <div className="rounded-2xl bg-cream-surface border border-sage/20 p-6 shadow-soft" role="status" aria-live="polite">
-        <h3 className="text-sage">We've got it.</h3>
-        <p className="mt-2 text-ink">A member of our clinical team will call you within the hour during opening hours.</p>
+      <div className="rounded-2xl bg-white border border-gray-200 p-6 shadow-soft" role="status" aria-live="polite">
+        <h3 className="text-brand-gold">We've got it.</h3>
+        <p className="mt-2 text-brand-dark">A member of our clinical team will call you within the hour during opening hours.</p>
       </div>
     );
   }
@@ -66,31 +66,31 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
     <form
       id={id}
       onSubmit={onSubmit}
-      className="rounded-2xl bg-cream-surface border border-sage/20 p-5 sm:p-6 shadow-soft"
+      className="rounded-2xl bg-white border border-gray-200 p-5 sm:p-6 shadow-soft"
       noValidate
     >
       <div className="space-y-3">
         <div>
-          <label htmlFor={`${id}-name`} className="block text-sm font-medium text-ink">Name</label>
+          <label htmlFor={`${id}-name`} className="block text-sm font-medium text-brand-dark">Name</label>
           <input
             id={`${id}-name`} name="name" type="text" required autoComplete="name"
-            className="mt-1 w-full rounded-xl border border-sage/30 bg-white px-4 py-3 text-ink placeholder:text-muted focus:border-sage min-h-12"
+            className="mt-1 w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-brand-dark placeholder:text-gray-600 focus:border-brand-gold min-h-12"
             placeholder="Your full name"
           />
         </div>
         <div>
-          <label htmlFor={`${id}-phone`} className="block text-sm font-medium text-ink">Phone</label>
+          <label htmlFor={`${id}-phone`} className="block text-sm font-medium text-brand-dark">Phone</label>
           <input
             id={`${id}-phone`} name="phone" type="tel" required inputMode="tel" autoComplete="tel"
-            className="mt-1 w-full rounded-xl border border-sage/30 bg-white px-4 py-3 text-ink placeholder:text-muted focus:border-sage min-h-12"
+            className="mt-1 w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-brand-dark placeholder:text-gray-600 focus:border-brand-gold min-h-12"
             placeholder="07…"
           />
         </div>
         <div>
-          <label htmlFor={`${id}-email`} className="block text-sm font-medium text-ink">Email</label>
+          <label htmlFor={`${id}-email`} className="block text-sm font-medium text-brand-dark">Email</label>
           <input
             id={`${id}-email`} name="email" type="email" required inputMode="email" autoComplete="email"
-            className="mt-1 w-full rounded-xl border border-sage/30 bg-white px-4 py-3 text-ink placeholder:text-muted focus:border-sage min-h-12"
+            className="mt-1 w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-brand-dark placeholder:text-gray-600 focus:border-brand-gold min-h-12"
             placeholder="you@example.com"
           />
         </div>
@@ -98,12 +98,12 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
         <button
           type="submit"
           disabled={pending}
-          className="w-full rounded-xl bg-terracotta-deep hover:bg-terracotta-deep/90 text-cream-surface font-semibold px-6 py-4 min-h-12 transition-colors disabled:opacity-60"
+          className="w-full rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-dark font-semibold px-6 py-4 min-h-12 transition-colors disabled:opacity-60"
         >
           {pending ? 'Sending…' : 'Book Free Consultation'}
         </button>
         {state === 'error' && errorMsg && (
-          <div role="alert" className="text-sm text-terracotta-deep">
+          <div role="alert" className="text-sm text-brand-goldHover">
             <p>{errorMsg}</p>
             <p className="mt-1">
               Call us directly on{' '}
@@ -114,7 +114,7 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
             </p>
           </div>
         )}
-        <p className="text-xs text-muted text-center">We'll call you back within 1 hour during opening hours. No spam, no obligation.</p>
+        <p className="text-xs text-gray-600 text-center">We'll call you back within 1 hour during opening hours. No spam, no obligation.</p>
       </div>
     </form>
   );

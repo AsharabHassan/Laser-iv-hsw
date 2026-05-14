@@ -8,14 +8,14 @@ const steps = [
 export function HowItWorks() {
   return (
     <section id="how" className="container py-16 md:py-24">
-      <p className="text-sm uppercase tracking-widest text-terracotta-deep">How it works</p>
+      <p className="text-sm uppercase tracking-widest text-brand-goldHover">How it works</p>
       <h2 className="mt-2">Four steps. No friction.</h2>
       <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {steps.map((s) => (
-          <li key={s.n} className="rounded-2xl border border-sage/15 bg-cream-surface p-6">
-            <span className="font-serif text-3xl text-sage">{s.n}</span>
-            <h3 className="mt-3 text-ink">{s.title}</h3>
-            <p className="mt-2 text-muted">{s.body}</p>
+          <li key={s.n} className="rounded-2xl border border-gray-200 bg-white p-6">
+            <span className="font-serif text-3xl text-brand-gold">{s.n}</span>
+            <h3 className="mt-3 text-brand-dark">{s.title}</h3>
+            <p className="mt-2 text-gray-600">{s.body}</p>
           </li>
         ))}
       </ol>

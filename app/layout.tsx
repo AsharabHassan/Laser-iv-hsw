@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
-import { Inter, Fraunces } from 'next/font/google';
+import { Lato, Playfair_Display } from 'next/font/google';
 import { Analytics } from '@/components/Analytics';
 import { ConsentBanner } from '@/components/ConsentBanner';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
-const fraunces = Fraunces({
-  subsets: ['latin'], variable: '--font-fraunces', display: 'swap', weight: ['400', '500', '600'],
+const lato = Lato({ subsets: ['latin'], variable: '--font-lato', display: 'swap', weight: ['300', '400', '700'] });
+const playfair = Playfair_Display({
+  subsets: ['latin'], variable: '--font-playfair', display: 'swap', weight: ['400', '600', '700'],
 });
 
 export const metadata: Metadata = {
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB" className={`${inter.variable} ${fraunces.variable}`}>
-      <body className="bg-cream text-ink antialiased font-sans">
+    <html lang="en-GB" className={`${lato.variable} ${playfair.variable}`}>
+      <body className="bg-white text-gray-800 antialiased font-sans">
         {children}
         <ConsentBanner />
         <Analytics />

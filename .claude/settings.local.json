@@ -24,7 +24,10 @@
       "Bash(npx lighthouse@latest http://localhost:3000 --preset=desktop --output=json --output-path=./lighthouse-desktop-v2 --chrome-flags=\"--headless --no-sandbox --disable-gpu\")",
       "Bash(git *)",
       "Bash(npx vitest *)",
-      "Bash(npm test *)"
+      "Bash(npm test *)",
+      "Bash(curl -s -o NUL -w \"HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "WebFetch(domain:lpwellness.harleystreetmedics.clinic)",
+      "Bash(curl -s -L -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\)\" \"https://lpwellness.harleystreetmedics.clinic/\")"
     ]
   }
 }

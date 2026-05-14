@@ -6,25 +6,20 @@ const config: Config = {
     container: { center: true, padding: '1rem', screens: { '2xl': '1180px' } },
     extend: {
       colors: {
-        sage: {
-          DEFAULT: '#5C7A6B',
-          light: '#A8C0AE',
-          dark: '#3F5749',
+        brand: {
+          gold: '#C5A059',
+          goldHover: '#B08D45',
+          dark: '#111827',
+          gray: '#F3F4F6',
+          accent: '#E5E7EB',
         },
-        cream: { DEFAULT: '#F7F3EC', surface: '#FFFEFB' },
-        terracotta: {
-          DEFAULT: '#C97755',
-          deep: '#8E4F3A',
-        },
-        ink: '#1F2A22',
-        muted: '#5C6359',
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        serif: ['var(--font-fraunces)', 'Georgia', 'serif'],
+        sans: ['var(--font-lato)', 'system-ui', 'sans-serif'],
+        serif: ['var(--font-playfair)', 'Georgia', 'serif'],
       },
       borderRadius: { '2xl': '1rem', '3xl': '1.5rem' },
-      boxShadow: { soft: '0 6px 24px -8px rgba(31,42,34,0.10)' },
+      boxShadow: { soft: '0 6px 24px -8px rgba(17,24,39,0.10)' },
       maxWidth: { content: '72rem' },
     },
   },

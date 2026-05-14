@@ -17,12 +17,12 @@ export function StickyMobileBar() {
     <div
       role="navigation"
       aria-label="Quick contact"
-      className="md:hidden fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 border-t border-sage/20 bg-cream-surface shadow-[0_-8px_24px_-12px_rgba(31,42,34,0.18)]"
+      className="md:hidden fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 border-t border-gray-200 bg-white shadow-[0_-8px_24px_-12px_rgba(31,42,34,0.18)]"
     >
-      <a href={`tel:${site.phoneE164}`} onClick={onCall} className="flex items-center justify-center gap-2 py-3 min-h-12 text-ink border-r border-sage/20">
+      <a href={`tel:${site.phoneE164}`} onClick={onCall} className="flex items-center justify-center gap-2 py-3 min-h-12 text-brand-dark border-r border-gray-200">
         <span aria-hidden="true">☎</span> Call now
       </a>
-      <a href="#lead-form" className="flex items-center justify-center gap-2 py-3 min-h-12 bg-terracotta-deep text-cream-surface font-semibold">
+      <a href="#lead-form" className="flex items-center justify-center gap-2 py-3 min-h-12 bg-brand-gold text-brand-dark font-semibold">
         Book Free →
       </a>
     </div>
