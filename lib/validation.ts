@@ -17,7 +17,6 @@ export const leadSchema = z.object({
 });
 
 export type Lead = z.infer<typeof leadSchema>;
-export type LeadInput = z.input<typeof leadSchema>;
 
 export function formatPhone(raw: string): string {
   const cleaned = raw.replace(/\s+/g, '');
