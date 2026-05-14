@@ -1,0 +1,25 @@
+export const site = {
+  name: 'Harley Street Wellness',
+  legalName: 'Harley Street Wellness Ltd',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://harleystreetwellness.example',
+  tagline: 'Doctor-led IV drips on Harley Street',
+  phoneDisplay: '+44 20 0000 0000',
+  phoneE164: '+442000000000',
+  email: 'hello@harleystreetwellness.example',
+  whatsapp: '+442000000000',
+  address: {
+    streetAddress: 'XX Harley Street',
+    addressLocality: 'London',
+    postalCode: 'W1G 0XX',
+    addressCountry: 'GB',
+    geo: { lat: 51.5197, lng: -0.1466 },
+  },
+  doctor: {
+    name: 'Dr. {{DOCTOR_NAME}}',
+    gmcNumber: '{{GMC_NUMBER}}',
+    bioShort: 'Clinical lead. {{DOCTOR_BIO_SHORT}}',
+  },
+  hours: 'Mon–Sat 9:00–19:00',
+  reviewCount: 0,
+  reviewAverage: 0,
+} as const;

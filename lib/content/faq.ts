@@ -1,0 +1,52 @@
+export type FaqItem = { q: string; a: string };
+
+export const faq: FaqItem[] = [
+  {
+    q: 'Where is Harley Street Wellness located?',
+    a: 'We are on Harley Street in central London, with the closest tube stations at Regent’s Park, Oxford Circus and Bond Street.',
+  },
+  {
+    q: 'How much does an IV drip cost in London?',
+    a: 'Our drips start at £150 for a Hydration Boost and go up to £595 for our highest-dose NAD+ infusion. Most popular drips sit between £195 and £350. A free consultation helps us recommend the right one for you.',
+  },
+  {
+    q: 'Is the consultation really free?',
+    a: 'Yes. The initial online consultation is complimentary so we can understand your goals, take a brief medical history and recommend a safe, suitable plan. There is no obligation to book treatment.',
+  },
+  {
+    q: 'Who administers the drips?',
+    a: 'All treatments are doctor-led. Our clinical lead, Dr. {{DOCTOR_NAME}}, is registered with the GMC (#{{GMC_NUMBER}}) and our nurses are NMC-registered.',
+  },
+  {
+    q: 'How long does an IV drip take?',
+    a: 'Most drips take 30 to 60 minutes. NAD+ infusions take longer — typically 90 minutes for 250mg and 2 to 3 hours for 500mg, because NAD+ is best tolerated when delivered slowly.',
+  },
+  {
+    q: 'Are same-day appointments available?',
+    a: 'Often yes — we hold same-day slots most days. Submit the form and we’ll call you back within an hour to confirm availability.',
+  },
+  {
+    q: 'What is IV laser therapy?',
+    a: 'IV laser therapy delivers low-level laser light intravenously at specific wavelengths (red, blue, green or yellow). It can be combined with an IV drip to amplify the effect. We are one of the very few Harley Street clinics offering it.',
+  },
+  {
+    q: 'Will I see results from one session?',
+    a: 'Many patients report feeling more energised, hydrated or focused the same day. Concerns like chronic fatigue or skin quality typically respond best to a short course rather than a single visit.',
+  },
+  {
+    q: 'How do I pay?',
+    a: 'We accept all major cards in clinic. Payment is taken after your treatment.',
+  },
+  {
+    q: 'Can I bring a friend?',
+    a: 'Absolutely — our private treatment rooms can comfortably accommodate a companion. Group bookings are available on request.',
+  },
+  {
+    q: 'What if I have a medical condition?',
+    a: 'Always book the free consultation first. We screen for contraindications including pregnancy, kidney disease and certain cardiac conditions before treatment.',
+  },
+  {
+    q: 'Can I get an IV drip for a hangover?',
+    a: 'Yes — our Hangover Rescue drip combines rapid fluids, B-complex, anti-nausea support and antioxidants. Many patients book it the same morning.',
+  },
+];
