@@ -12,8 +12,16 @@ import { FinalCta } from '@/components/FinalCta';
 import { Footer } from '@/components/Footer';
 import { StickyMobileBar } from '@/components/StickyMobileBar';
 import { WhatsAppFab } from '@/components/WhatsAppFab';
+import { buildMedicalBusinessSchema, buildFaqSchema, buildProcedureSchemas } from '@/lib/schema';
+import { drips } from '@/lib/content/drips';
+import { faq } from '@/lib/content/faq';
 
 export default function Page() {
+  const schemas = [
+    buildMedicalBusinessSchema(),
+    buildFaqSchema(faq),
+    ...buildProcedureSchemas(drips),
+  ];
   return (
     <>
       <Header />
@@ -32,6 +40,13 @@ export default function Page() {
       <Footer />
       <StickyMobileBar />
       <WhatsAppFab />
+      {schemas.map((s, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }}
+        />
+      ))}
     </>
   );
 }
