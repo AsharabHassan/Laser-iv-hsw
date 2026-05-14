@@ -9,8 +9,11 @@ export function DripMenu() {
     <section id="menu" className="container py-16 md:py-24">
       <div className="max-w-2xl">
         <p className="text-sm uppercase tracking-widest text-brand-goldHover">The menu</p>
-        <h2 className="mt-2">Pick your base drip. Add laser to supercharge it.</h2>
-        <p className="mt-4 text-gray-600">Every drip is prescribed by a GMC-registered doctor after a free consultation. Add IV laser therapy for +£195 to amplify cellular energy, support healing and accelerate recovery.</p>
+        <h2 className="mt-2">Pick your base drip. Add laser if clinically appropriate.</h2>
+        <p className="mt-4 text-gray-600">
+          Every drip is prescribed by a GMC-registered doctor after a free consultation. IV laser therapy can be
+          added for +&pound;195 when it fits your treatment plan.
+        </p>
       </div>
 
       <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -19,10 +22,10 @@ export function DripMenu() {
 
       <div className="mt-16">
         <h3 className="text-brand-dark">Booster shots</h3>
-        <p className="mt-1 text-gray-600">Quick add-ons — five minutes in clinic.</p>
+        <p className="mt-1 text-gray-600">Quick add-ons, usually completed in around five minutes in clinic.</p>
         <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {boosters.map((d) => (
-            <div key={d.id} className="rounded-xl bg-white border border-gray-200 p-4 flex items-baseline justify-between">
+            <div key={d.id} className="rounded-lg bg-white border border-gray-200 p-4 flex items-baseline justify-between">
               <span className="text-brand-dark">{d.name.replace(' Booster Shot', '')}</span>
               <span className="text-brand-goldHover font-medium">{d.priceLabel}</span>
             </div>
@@ -31,7 +34,8 @@ export function DripMenu() {
       </div>
 
       <p className="mt-10 text-sm text-gray-600 max-w-3xl">
-        Not suitable during pregnancy or with certain medical conditions. We always screen for contraindications during your free consultation before treatment.
+        Not suitable during pregnancy or with certain medical conditions. We always screen for contraindications
+        during your free consultation before treatment.
       </p>
     </section>
   );

@@ -1,6 +1,7 @@
 'use server';
 
 import { leadSchema, formatPhone } from '@/lib/validation';
+import type { LocationId } from '@/lib/content/site';
 
 export type LeadSource = {
   utm_source?: string;
@@ -24,13 +25,23 @@ export type SubmitInput = {
 
 export type SubmitResult = { ok: true } | { ok: false; error: string };
 
+function resolveLocation(page: string): LocationId {
+  return page.startsWith('/glasgow') ? 'glasgow' : 'london';
+}
+
+function webhookFor(location: LocationId): string | undefined {
+  if (location === 'glasgow') return process.env.GHL_WEBHOOK_URL_GLASGOW;
+  return process.env.GHL_WEBHOOK_URL_LONDON;
+}
+
 export async function submitLead(input: SubmitInput): Promise<SubmitResult> {
   const parsed = leadSchema.safeParse(input);
   if (!parsed.success) {
     return { ok: false, error: 'Please check the form and try again.' };
   }
 
-  const webhookUrl = process.env.GHL_WEBHOOK_URL;
+  const location = resolveLocation(input.source.page);
+  const webhookUrl = webhookFor(location);
   if (!webhookUrl) {
     return { ok: false, error: 'Form is temporarily unavailable. Please call us.' };
   }
@@ -40,6 +51,7 @@ export async function submitLead(input: SubmitInput): Promise<SubmitResult> {
     phone: formatPhone(parsed.data.phone),
     email: parsed.data.email,
     submittedAt: new Date(parsed.data.submittedAt).toISOString(),
+    location,
     ...input.source,
   };
 

@@ -1,8 +1,8 @@
-import { site } from '@/lib/content/site';
+import { site as defaultSite, type SiteConfig } from '@/lib/content/site';
 import type { Drip } from '@/lib/content/drips';
 import type { FaqItem } from '@/lib/content/faq';
 
-export function buildMedicalBusinessSchema() {
+export function buildMedicalBusinessSchema(site: SiteConfig = defaultSite) {
   const base: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': ['MedicalBusiness', 'LocalBusiness'],
@@ -20,7 +20,7 @@ export function buildMedicalBusinessSchema() {
       addressCountry: site.address.addressCountry,
     },
     geo: { '@type': 'GeoCoordinates', latitude: site.address.geo.lat, longitude: site.address.geo.lng },
-    openingHours: 'Mo-Sa 09:00-19:00',
+    openingHours: site.openingHoursSchema,
   };
   if (site.reviewCount >= 5 && site.reviewAverage > 0) {
     base.aggregateRating = {

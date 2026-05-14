@@ -1,7 +1,7 @@
 const options = [
   {
     name: 'Klarna',
-    headline: 'Pay in 3 — interest free',
+    headline: 'Pay in 3, interest free',
     body: 'Split any treatment into 3 interest-free instalments. Soft credit check, instant decision.',
     aria: 'Klarna logo',
   },
@@ -13,8 +13,8 @@ const options = [
   },
   {
     name: 'Ideal4Finance',
-    headline: '0% medical loan up to £1,000',
-    body: 'Authorised medical finance for treatments and courses. 0% APR available — apply during your free consultation.',
+    headline: '0% medical loan up to \u00a31,000',
+    body: 'Authorised medical finance for treatments and courses. 0% APR available, apply during your free consultation.',
     aria: 'Ideal4Finance logo',
   },
 ];
@@ -26,14 +26,13 @@ export function Financing() {
         <p className="text-sm uppercase tracking-widest text-brand-goldHover">Pay your way</p>
         <h2 className="mt-2">Spread the cost. No interest.</h2>
         <p className="mt-4 text-gray-700">
-          Wellness shouldn&rsquo;t be a one-off expense. Split a single drip, a laser course, or your monthly programme
-          over manageable payments &mdash; interest free.
+          Split a single drip, a laser course, or your monthly programme over manageable payments, interest free.
         </p>
       </div>
 
       <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {options.map((o) => (
-          <div key={o.name} className="rounded-2xl bg-white border border-gray-200 p-6 shadow-soft flex flex-col">
+          <div key={o.name} className="rounded-lg bg-white border border-gray-200 p-6 shadow-soft flex flex-col">
             <div className="flex items-center gap-3">
               <span
                 aria-label={o.aria}
@@ -48,11 +47,12 @@ export function Financing() {
         ))}
       </div>
 
-      <div className="mt-8 rounded-2xl bg-brand-gray border border-gray-200 p-6 md:p-8">
+      <div className="mt-8 rounded-lg bg-brand-gray border border-gray-200 p-6 md:p-8">
         <p className="font-serif text-lg text-brand-dark">An example.</p>
         <p className="mt-2 text-gray-700">
-          A full IV laser course of 6 at <span className="text-brand-dark font-semibold">£1,495</span> works out to about
-          {' '}<span className="text-brand-dark font-semibold">£124 per month over 12 months</span> with Ideal4Finance &mdash; 0% APR, subject to status.
+          A full IV laser course of 6 at <span className="text-brand-dark font-semibold">&pound;1,495</span> works
+          out to about <span className="text-brand-dark font-semibold">&pound;124 per month over 12 months</span>{' '}
+          with Ideal4Finance, 0% APR, subject to status.
         </p>
       </div>
 

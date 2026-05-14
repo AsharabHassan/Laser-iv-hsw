@@ -1,6 +1,9 @@
+import { site as defaultSite, type SiteConfig } from '@/lib/content/site';
 import { LeadForm } from './LeadForm';
 
-export function FinalCta() {
+type Props = { site?: SiteConfig };
+
+export function FinalCta({ site = defaultSite }: Props) {
   return (
     <section id="final-cta" className="container py-16 md:py-24 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
       <div>
@@ -10,7 +13,7 @@ export function FinalCta() {
           No obligation. We call you back within an hour during clinic hours to plan the right drip for you.
         </p>
       </div>
-      <LeadForm variant="cta" id="footer-form" />
+      <LeadForm variant="cta" id="footer-form" site={site} />
     </section>
   );
 }

@@ -1,46 +1,50 @@
+import { site as defaultSite, type SiteConfig } from '@/lib/content/site';
+
+type Props = { site?: SiteConfig };
+
 const points = [
   {
     title: 'IV laser therapy is clinic-only',
-    body: 'The equipment is medical-grade and not portable. Mobile services physically cannot deliver our laser-enhanced infusion — it is the single biggest reason patients choose us.',
+    body: 'The equipment is medical-grade and not designed for a mobile visit. Laser-enhanced infusion is delivered in clinic.',
   },
   {
-    title: 'Sterile, regulated environment',
-    body: 'Our private treatment rooms meet medical-grade aseptic standards. Reduces infection risk versus an infusion administered on a sofa or hotel bed.',
+    title: 'Sterile, controlled environment',
+    body: 'Private treatment rooms, aseptic standards and observation equipment reduce avoidable clinical risk.',
   },
   {
     title: 'GMC doctor on site',
-    body: 'A registered doctor is on the premises throughout your treatment to handle any reaction immediately. Mobile services typically send a single roving nurse with no clinical backup.',
+    body: 'A registered doctor is available throughout your treatment pathway, from prescription to suitability screening.',
   },
   {
-    title: 'Full diagnostics on hand',
-    body: 'Bloods, blood pressure, ECG and observation equipment available the moment you need them. Not something a mobile bag can carry.',
+    title: 'Diagnostics on hand',
+    body: 'Bloods, blood pressure, ECG and observation equipment are available when clinically required.',
   },
   {
     title: 'No travel surcharge',
-    body: 'Home and hotel IV services routinely add £30–£100 in travel fees, parking, and minimum spend. Our headline price is the price.',
+    body: 'Our headline price is the clinic price, without home-visit travel fees, parking fees or mobile minimum spend.',
   },
   {
     title: 'A proper recovery space',
-    body: 'Reclining medical chair, calm lighting, fresh air, espresso afterwards. Designed for the experience — not your kitchen counter.',
+    body: 'Reclining medical chairs, quiet rooms and a treatment schedule designed around recovery rather than rushing.',
   },
 ];
 
-export function InClinicVsMobile() {
+export function InClinicVsMobile({ site = defaultSite }: Props) {
   return (
     <section id="why-clinic" className="bg-brand-gray border-y border-gray-200 py-16 md:py-24">
       <div className="container">
         <div className="max-w-2xl">
           <p className="text-sm uppercase tracking-widest text-brand-goldHover">Why come in</p>
-          <h2 className="mt-2">In-clinic, not at home. Here&rsquo;s why it matters.</h2>
+          <h2 className="mt-2">In-clinic, not at home.</h2>
           <p className="mt-4 text-gray-700">
-            Most London IV providers are mobile &mdash; a nurse drives to your living room with a kit bag.
-            We are deliberately a clinic. The treatment is better, safer, and more effective in the right setting.
+            IV therapy is safer and more controlled in a clinical setting. Our {site.address.streetName} clinic is built for
+            screening, observation and doctor-led treatment planning.
           </p>
         </div>
 
         <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {points.map((p) => (
-            <div key={p.title} className="rounded-2xl bg-white border border-gray-200 p-6 shadow-soft">
+            <div key={p.title} className="rounded-lg bg-white border border-gray-200 p-6 shadow-soft">
               <p className="font-serif text-xl text-brand-dark">{p.title}</p>
               <p className="mt-2 text-gray-700">{p.body}</p>
             </div>

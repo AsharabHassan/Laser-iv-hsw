@@ -1,10 +1,23 @@
-const items = [
-  { title: 'IV laser, with every drip', body: 'Pair any infusion with intravenous laser therapy from +£195 — a clinically distinct upgrade almost no other Harley Street clinic offers.' },
-  { title: 'Doctor-led', body: 'Every treatment is prescribed and overseen by a GMC-registered doctor — not a beautician.' },
-  { title: 'Harley Street location', body: 'London\'s medical heart. Private treatment rooms, easy access from Oxford Circus and Regent\'s Park.' },
-];
+import { site as defaultSite, type SiteConfig } from '@/lib/content/site';
 
-export function WhyUs() {
+type Props = { site?: SiteConfig };
+
+export function WhyUs({ site = defaultSite }: Props) {
+  const items = [
+    {
+      title: 'IV laser, with every drip',
+      body: 'Pair any infusion with intravenous laser therapy from +£195, prescribed after clinical screening.',
+    },
+    {
+      title: 'Doctor-led',
+      body: 'Every treatment is prescribed and overseen by a GMC-registered doctor, not a walk-in wellness menu.',
+    },
+    {
+      title: `${site.cityDescriptor.charAt(0).toUpperCase() + site.cityDescriptor.slice(1)} clinic`,
+      body: `Private treatment rooms at ${site.address.streetAddress}, ${site.address.addressLocality} ${site.address.postalCode}.`,
+    },
+  ];
+
   return (
     <section className="bg-white border-y border-gray-200 py-12 md:py-16">
       <div className="container grid md:grid-cols-3 gap-8">

@@ -17,7 +17,7 @@ export function ConsentBanner() {
   if (!show) return null;
 
   return (
-    <div role="dialog" aria-label="Cookie preferences" className="fixed bottom-20 md:bottom-4 inset-x-2 md:inset-x-auto md:right-4 z-50 max-w-md rounded-2xl bg-brand-dark text-white p-4 shadow-soft">
+    <div role="dialog" aria-label="Cookie preferences" className="fixed bottom-20 md:bottom-4 inset-x-2 md:inset-x-auto md:right-4 z-50 max-w-md rounded-lg bg-brand-dark text-white p-4 shadow-soft">
       <p className="text-sm">
         We use cookies for analytics and to measure ads performance. You can accept or decline non-essential cookies.
       </p>

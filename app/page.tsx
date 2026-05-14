@@ -1,19 +1,19 @@
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { WhyUs } from '@/components/WhyUs';
+import { ClinicPictures } from '@/components/ClinicPictures';
 import { DripMenu } from '@/components/DripMenu';
 import { LaserSection } from '@/components/LaserSection';
 import { InClinicVsMobile } from '@/components/InClinicVsMobile';
 import { Financing } from '@/components/Financing';
 import { HowItWorks } from '@/components/HowItWorks';
+import { TeamSection } from '@/components/TeamSection';
 import { Testimonials } from '@/components/Testimonials';
 import { Faq } from '@/components/Faq';
-import { AboutDoctor } from '@/components/AboutDoctor';
 import { LocationMap } from '@/components/LocationMap';
 import { FinalCta } from '@/components/FinalCta';
 import { Footer } from '@/components/Footer';
 import { StickyMobileBar } from '@/components/StickyMobileBar';
-import { WhatsAppFab } from '@/components/WhatsAppFab';
 import { buildMedicalBusinessSchema, buildFaqSchema, buildProcedureSchemas } from '@/lib/schema';
 import { drips } from '@/lib/content/drips';
 import { faq } from '@/lib/content/faq';
@@ -30,20 +30,20 @@ export default function Page() {
       <main>
         <Hero />
         <WhyUs />
+        <ClinicPictures />
         <LaserSection />
         <DripMenu />
         <Financing />
         <InClinicVsMobile />
         <HowItWorks />
+        <TeamSection />
         <Testimonials />
         <Faq />
-        <AboutDoctor />
         <LocationMap />
         <FinalCta />
       </main>
       <Footer />
       <StickyMobileBar />
-      <WhatsAppFab />
       {schemas.map((s, i) => (
         <script
           key={i}

@@ -1,19 +1,27 @@
-export type Testimonial = { quote: string; author: string; service: string };
+export type PatientExperience = {
+  title: string;
+  body: string;
+  image: string;
+  imageAlt: string;
+};
 
-export const testimonials: Testimonial[] = [
+export const testimonials: PatientExperience[] = [
   {
-    quote: '{{TESTIMONIAL_1_QUOTE}}',
-    author: '{{TESTIMONIAL_1_AUTHOR}}',
-    service: 'Energy & Recovery drip',
+    title: 'Clear medical screening',
+    body: 'Patients start with a consultation so the team can review goals, medical history and contraindications before prescribing treatment.',
+    image: '/images/private-consultation.png',
+    imageAlt: 'Doctor-led consultation in a private clinic room',
   },
   {
-    quote: '{{TESTIMONIAL_2_QUOTE}}',
-    author: '{{TESTIMONIAL_2_AUTHOR}}',
-    service: 'NAD+ 250mg',
+    title: 'Private treatment rooms',
+    body: 'Appointments are designed to feel calm and discreet, with the equipment prepared before the patient arrives.',
+    image: '/images/hero-treatment-suite.png',
+    imageAlt: 'Premium IV therapy room prepared for treatment',
   },
   {
-    quote: '{{TESTIMONIAL_3_QUOTE}}',
-    author: '{{TESTIMONIAL_3_AUTHOR}}',
-    service: 'IV Laser Therapy (course of 6)',
+    title: 'Laser-enhanced plans',
+    body: 'When clinically appropriate, IV laser therapy can be added to a drip or booked as a standalone course.',
+    image: '/images/laser-infusion-detail.png',
+    imageAlt: 'Intravenous laser therapy equipment with coloured wavelength lights',
   },
 ];

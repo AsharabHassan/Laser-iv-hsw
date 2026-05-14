@@ -2,11 +2,11 @@
 
 import { useRef, useState, useTransition } from 'react';
 import { submitLead, type LeadSource } from '@/app/actions/submit-lead';
-import { site } from '@/lib/content/site';
+import { site as defaultSite, type SiteConfig } from '@/lib/content/site';
 
-type Props = { variant?: 'hero' | 'cta'; id?: string };
+type Props = { variant?: 'hero' | 'cta'; id?: string; site?: SiteConfig };
 
-export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
+export function LeadForm({ variant = 'hero', id = 'lead-form', site = defaultSite }: Props) {
   const formMountedAt = useRef(Date.now());
   const [state, setState] = useState<'idle' | 'ok' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -55,7 +55,7 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
 
   if (state === 'ok') {
     return (
-      <div className="rounded-2xl bg-white border border-gray-200 p-6 shadow-soft" role="status" aria-live="polite">
+      <div className="rounded-lg bg-white border border-gray-200 p-6 shadow-soft" role="status" aria-live="polite">
         <h3 className="text-brand-gold">We've got it.</h3>
         <p className="mt-2 text-brand-dark">A member of our clinical team will call you within the hour during opening hours.</p>
       </div>
@@ -66,7 +66,7 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
     <form
       id={id}
       onSubmit={onSubmit}
-      className="rounded-2xl bg-white border border-gray-200 p-5 sm:p-6 shadow-soft"
+      className="rounded-lg bg-white border border-gray-200 p-5 sm:p-6 shadow-soft"
       noValidate
     >
       <div className="space-y-3">
@@ -83,7 +83,7 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
           <input
             id={`${id}-phone`} name="phone" type="tel" required inputMode="tel" autoComplete="tel"
             className="mt-1 w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-brand-dark placeholder:text-gray-600 focus:border-brand-gold min-h-12"
-            placeholder="07…"
+            placeholder="07..."
           />
         </div>
         <div>
@@ -100,7 +100,7 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
           disabled={pending}
           className="w-full rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-dark font-semibold px-6 py-4 min-h-12 transition-colors disabled:opacity-60"
         >
-          {pending ? 'Sending…' : 'Book Free Consultation'}
+          {pending ? 'Sending...' : 'Book Free Consultation'}
         </button>
         {state === 'error' && errorMsg && (
           <div role="alert" className="text-sm text-brand-goldHover">
