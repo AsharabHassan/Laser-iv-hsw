@@ -1,0 +1,38 @@
+import { drips } from '@/lib/content/drips';
+import { DripCard } from './DripCard';
+
+export function DripMenu() {
+  const visible = drips.filter((d) => d.category !== 'laser' && d.category !== 'booster');
+  const boosters = drips.filter((d) => d.category === 'booster');
+
+  return (
+    <section id="menu" className="container py-16 md:py-24">
+      <div className="max-w-2xl">
+        <p className="text-sm uppercase tracking-widest text-terracotta">The menu</p>
+        <h2 className="mt-2">IV drips for energy, immunity, recovery and glow.</h2>
+        <p className="mt-4 text-muted">Every drip is prescribed after a free consultation. Prices are per session — bundles available on request.</p>
+      </div>
+
+      <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {visible.map((d) => <DripCard key={d.id} drip={d} />)}
+      </div>
+
+      <div className="mt-16">
+        <h3 className="text-ink">Booster shots</h3>
+        <p className="mt-1 text-muted">Quick add-ons — five minutes in clinic.</p>
+        <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {boosters.map((d) => (
+            <div key={d.id} className="rounded-xl bg-cream-surface border border-sage/15 p-4 flex items-baseline justify-between">
+              <span className="text-ink">{d.name.replace(' Booster Shot', '')}</span>
+              <span className="text-terracotta font-medium">{d.priceLabel}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <p className="mt-10 text-sm text-muted max-w-3xl">
+        Not suitable during pregnancy or with certain medical conditions. We always screen for contraindications during your free consultation before treatment.
+      </p>
+    </section>
+  );
+}
