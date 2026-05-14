@@ -2,7 +2,7 @@ export const site = {
   name: 'Harley Street Wellness',
   legalName: 'Harley Street Wellness Ltd',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://harleystreetwellness.example',
-  tagline: 'Doctor-led IV drips on Harley Street',
+  tagline: 'Doctor-led IV drips supercharged by laser, on Harley Street',
   phoneDisplay: '+44 20 0000 0000',
   phoneE164: '+442000000000',
   email: 'hello@harleystreetwellness.example',

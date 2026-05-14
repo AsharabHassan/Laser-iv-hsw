@@ -1,6 +1,6 @@
 const items = [
+  { title: 'IV laser, with every drip', body: 'Pair any infusion with intravenous laser therapy from +£195 — a clinically distinct upgrade almost no other Harley Street clinic offers.' },
   { title: 'Doctor-led', body: 'Every treatment is prescribed and overseen by a GMC-registered doctor — not a beautician.' },
-  { title: 'Pharmaceutical-grade', body: 'Sterile infusions prepared to medical standards. No diluted compounds, no shortcuts.' },
   { title: 'Harley Street location', body: 'London\'s medical heart. Private treatment rooms, easy access from Oxford Circus and Regent\'s Park.' },
 ];
 

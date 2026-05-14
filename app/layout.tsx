@@ -10,12 +10,12 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: 'Harley Street Wellness — Doctor-led IV Drips in London',
-  description: 'Doctor-led IV drip therapy on Harley Street. From £150. Same-day appointments. Book your free consultation.',
+  title: 'Harley Street Wellness — IV Drips + Laser Therapy in London',
+  description: 'Doctor-led IV drips supercharged with intravenous laser therapy on Harley Street. From £150, add laser for +£195. Same-day appointments. Book your free consultation.',
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
   openGraph: {
-    title: 'Harley Street Wellness — Doctor-led IV Drips in London',
-    description: 'From £150. Same-day appointments on Harley Street.',
+    title: 'IV Drips + Laser Therapy on Harley Street — Harley Street Wellness',
+    description: 'The combo barely anyone in London offers. IV drips from £150, add laser for +£195.',
     type: 'website',
   },
 };

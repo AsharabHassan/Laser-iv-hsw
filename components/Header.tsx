@@ -9,8 +9,8 @@ export function Header() {
           {site.name}
         </Link>
         <nav className="hidden md:flex items-center gap-8 text-sm">
-          <a href="#menu" className="text-ink hover:text-sage">Drips</a>
-          <a href="#laser" className="text-ink hover:text-sage">IV Laser</a>
+          <a href="#laser" className="text-ink hover:text-sage font-medium">IV Laser</a>
+          <a href="#menu" className="text-ink hover:text-sage">Drip menu</a>
           <a href="#how" className="text-ink hover:text-sage">How it works</a>
           <a href="#faq" className="text-ink hover:text-sage">FAQ</a>
         </nav>

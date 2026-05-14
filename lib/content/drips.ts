@@ -188,6 +188,9 @@ export const drips: Drip[] = [
   },
 ];
 
+export const LASER_ADDON_PRICE = 195;
+export const LASER_ADDON_LABEL = '+£195';
+
 export const categoryLabels: Record<DripCategory, string> = {
   energy: 'Energy',
   immunity: 'Immunity',

@@ -2,12 +2,20 @@ export type FaqItem = { q: string; a: string };
 
 export const faq: FaqItem[] = [
   {
+    q: 'What is IV laser therapy and why combine it with an IV drip?',
+    a: 'IV laser therapy delivers low-level laser light intravenously at specific wavelengths (red, blue, green or yellow). When paired with an IV drip, it helps your cells absorb the vitamins, minerals and amino acids more efficiently — patients describe the combo as a deeper, longer-lasting effect than a drip alone. We are one of the very few Harley Street clinics offering this.',
+  },
+  {
+    q: 'How much does it cost to add IV laser to my drip?',
+    a: 'Add IV laser to any drip for +£195. Standalone IV laser sessions are £295, or £1,495 for a course of six. Bundles available on request.',
+  },
+  {
     q: 'Where is Harley Street Wellness located?',
     a: 'We are on Harley Street in central London, with the closest tube stations at Regent’s Park, Oxford Circus and Bond Street.',
   },
   {
     q: 'How much does an IV drip cost in London?',
-    a: 'Our drips start at £150 for a Hydration Boost and go up to £595 for our highest-dose NAD+ infusion. Most popular drips sit between £195 and £350. A free consultation helps us recommend the right one for you.',
+    a: 'Our drips start at £150 for a Hydration Boost and go up to £595 for our highest-dose NAD+ infusion. Most popular drips sit between £195 and £350. A free consultation helps us recommend the right one — and whether to add IV laser therapy on top.',
   },
   {
     q: 'Is the consultation really free?',
@@ -24,10 +32,6 @@ export const faq: FaqItem[] = [
   {
     q: 'Are same-day appointments available?',
     a: 'Often yes — we hold same-day slots most days. Submit the form and we’ll call you back within an hour to confirm availability.',
-  },
-  {
-    q: 'What is IV laser therapy?',
-    a: 'IV laser therapy delivers low-level laser light intravenously at specific wavelengths (red, blue, green or yellow). It can be combined with an IV drip to amplify the effect. We are one of the very few Harley Street clinics offering it.',
   },
   {
     q: 'Will I see results from one session?',

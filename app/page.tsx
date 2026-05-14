@@ -28,8 +28,8 @@ export default function Page() {
       <main>
         <Hero />
         <WhyUs />
-        <DripMenu />
         <LaserSection />
+        <DripMenu />
         <HowItWorks />
         <Testimonials />
         <Faq />

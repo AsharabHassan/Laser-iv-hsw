@@ -9,8 +9,8 @@ export function DripMenu() {
     <section id="menu" className="container py-16 md:py-24">
       <div className="max-w-2xl">
         <p className="text-sm uppercase tracking-widest text-terracotta-deep">The menu</p>
-        <h2 className="mt-2">IV drips for energy, immunity, recovery and glow.</h2>
-        <p className="mt-4 text-muted">Every drip is prescribed after a free consultation. Prices are per session — bundles available on request.</p>
+        <h2 className="mt-2">Pick your base drip. Add laser to supercharge it.</h2>
+        <p className="mt-4 text-muted">Every drip is prescribed by a GMC-registered doctor after a free consultation. Add IV laser therapy for +£195 to amplify cellular energy, support healing and accelerate recovery.</p>
       </div>
 
       <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
