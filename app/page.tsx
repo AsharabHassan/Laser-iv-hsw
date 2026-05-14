@@ -10,6 +10,8 @@ import { AboutDoctor } from '@/components/AboutDoctor';
 import { LocationMap } from '@/components/LocationMap';
 import { FinalCta } from '@/components/FinalCta';
 import { Footer } from '@/components/Footer';
+import { StickyMobileBar } from '@/components/StickyMobileBar';
+import { WhatsAppFab } from '@/components/WhatsAppFab';
 
 export default function Page() {
   return (
@@ -28,6 +30,8 @@ export default function Page() {
         <FinalCta />
       </main>
       <Footer />
+      <StickyMobileBar />
+      <WhatsAppFab />
     </>
   );
 }
