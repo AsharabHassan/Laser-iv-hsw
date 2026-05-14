@@ -7,7 +7,7 @@ export function AboutDoctor() {
         <span className="font-serif">Photo of {site.doctor.name}</span>
       </div>
       <div>
-        <p className="text-sm uppercase tracking-widest text-terracotta">Your clinical lead</p>
+        <p className="text-sm uppercase tracking-widest text-terracotta-deep">Your clinical lead</p>
         <h2 className="mt-2">{site.doctor.name}</h2>
         <p className="mt-2 text-muted">GMC #{site.doctor.gmcNumber}</p>
         <p className="mt-5 text-ink/90">{site.doctor.bioShort}</p>

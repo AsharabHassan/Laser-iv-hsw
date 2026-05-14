@@ -15,7 +15,7 @@ export function LaserSection() {
     <section id="laser" className="bg-ink text-cream py-16 md:py-24">
       <div className="container grid md:grid-cols-2 gap-10 md:gap-16 items-start">
         <div>
-          <p className="text-sm uppercase tracking-widest text-terracotta">The Harley Street Wellness difference</p>
+          <p className="text-sm uppercase tracking-widest text-cream-surface/70">The Harley Street Wellness difference</p>
           <h2 className="mt-2 text-cream">IV Laser Therapy — barely anyone in London offers this.</h2>
           <p className="mt-5 text-cream/80">
             We deliver low-level laser wavelengths directly into the bloodstream. It can be combined with any of our drips to amplify cellular energy, support healing and accelerate recovery.
@@ -32,14 +32,14 @@ export function LaserSection() {
               </div>
             )}
             {course && (
-              <div className="rounded-2xl bg-terracotta text-cream-surface p-4">
-                <p className="text-cream-surface/80 text-xs uppercase tracking-wide">Course of 6</p>
+              <div className="rounded-2xl bg-terracotta-deep text-cream-surface p-4">
+                <p className="text-cream-surface text-xs uppercase tracking-wide">Course of 6</p>
                 <p className="mt-1 text-2xl font-serif">{course.priceLabel}</p>
               </div>
             )}
           </div>
 
-          <a href="#lead-form" className="mt-8 inline-flex rounded-xl bg-terracotta hover:bg-terracotta-deep text-cream-surface font-medium px-6 py-3 min-h-12 items-center">
+          <a href="#lead-form" className="mt-8 inline-flex rounded-xl bg-terracotta-deep hover:bg-terracotta-deep/90 text-cream-surface font-semibold px-6 py-3 min-h-12 items-center">
             Ask about IV Laser
           </a>
         </div>

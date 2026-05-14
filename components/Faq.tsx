@@ -3,7 +3,7 @@ import { faq } from '@/lib/content/faq';
 export function Faq() {
   return (
     <section id="faq" className="container py-16 md:py-24">
-      <p className="text-sm uppercase tracking-widest text-terracotta">FAQ</p>
+      <p className="text-sm uppercase tracking-widest text-terracotta-deep">FAQ</p>
       <h2 className="mt-2">Common questions, answered.</h2>
       <div className="mt-10 max-w-3xl divide-y divide-sage/15 rounded-2xl border border-sage/15 bg-cream-surface">
         {faq.map((item, i) => (

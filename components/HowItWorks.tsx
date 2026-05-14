@@ -8,7 +8,7 @@ const steps = [
 export function HowItWorks() {
   return (
     <section id="how" className="container py-16 md:py-24">
-      <p className="text-sm uppercase tracking-widest text-terracotta">How it works</p>
+      <p className="text-sm uppercase tracking-widest text-terracotta-deep">How it works</p>
       <h2 className="mt-2">Four steps. No friction.</h2>
       <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {steps.map((s) => (

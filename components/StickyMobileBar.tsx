@@ -22,7 +22,7 @@ export function StickyMobileBar() {
       <a href={`tel:${site.phoneE164}`} onClick={onCall} className="flex items-center justify-center gap-2 py-3 min-h-12 text-ink border-r border-sage/20">
         <span aria-hidden="true">☎</span> Call now
       </a>
-      <a href="#lead-form" className="flex items-center justify-center gap-2 py-3 min-h-12 bg-terracotta text-cream-surface font-medium">
+      <a href="#lead-form" className="flex items-center justify-center gap-2 py-3 min-h-12 bg-terracotta-deep text-cream-surface font-semibold">
         Book Free →
       </a>
     </div>

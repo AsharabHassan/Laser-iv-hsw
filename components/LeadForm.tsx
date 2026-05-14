@@ -97,7 +97,7 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
         <button
           type="submit"
           disabled={pending}
-          className="w-full rounded-xl bg-terracotta hover:bg-terracotta-deep text-cream-surface font-medium px-6 py-4 min-h-12 transition-colors disabled:opacity-60"
+          className="w-full rounded-xl bg-terracotta-deep hover:bg-terracotta-deep/90 text-cream-surface font-semibold px-6 py-4 min-h-12 transition-colors disabled:opacity-60"
         >
           {pending ? 'Sending…' : 'Book Free Consultation'}
         </button>

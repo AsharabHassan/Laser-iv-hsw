@@ -4,13 +4,13 @@ export function DripCard({ drip }: { drip: Drip }) {
   return (
     <article className={`relative rounded-2xl bg-cream-surface border ${drip.featured ? 'border-terracotta/40' : 'border-sage/15'} p-5 sm:p-6 shadow-soft flex flex-col`}>
       {drip.featured && (
-        <span className="absolute -top-3 left-5 rounded-full bg-terracotta text-cream-surface text-[11px] uppercase tracking-wide px-3 py-1">
+        <span className="absolute -top-3 left-5 rounded-full bg-terracotta-deep text-cream-surface text-[11px] uppercase tracking-wide px-3 py-1">
           Popular
         </span>
       )}
       <header className="flex items-start justify-between gap-3">
         <h3 className="text-ink">{drip.name}</h3>
-        <span className="shrink-0 text-terracotta font-medium">{drip.priceLabel}</span>
+        <span className="shrink-0 text-terracotta-deep font-medium">{drip.priceLabel}</span>
       </header>
       <p className="mt-2 text-sm text-muted">{drip.duration}</p>
       <p className="mt-3 text-ink/90">{drip.blurb}</p>

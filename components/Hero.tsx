@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section className="container pt-8 md:pt-16 pb-12 md:pb-20 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
       <div>
-        <p className="text-sm uppercase tracking-widest text-terracotta">IV Drip Therapy · Harley Street</p>
+        <p className="text-sm uppercase tracking-widest text-terracotta-deep">IV Drip Therapy · Harley Street</p>
         <h1 className="mt-3">
           Doctor-led IV drips on Harley Street.<br />
           <span className="text-sage">Feel the difference in 45 minutes.</span>

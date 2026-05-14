@@ -22,7 +22,7 @@ export function ConsentBanner() {
         We use cookies for analytics and to measure ads performance. You can accept or decline non-essential cookies.
       </p>
       <div className="mt-3 flex gap-2">
-        <button onClick={() => choose('granted')} className="rounded-xl bg-terracotta hover:bg-terracotta-deep text-cream-surface px-4 py-2 text-sm font-medium">Accept</button>
+        <button onClick={() => choose('granted')} className="rounded-xl bg-terracotta-deep hover:bg-terracotta-deep/90 text-cream-surface px-4 py-2 text-sm font-semibold">Accept</button>
         <button onClick={() => choose('denied')} className="rounded-xl border border-cream/30 text-cream px-4 py-2 text-sm">Decline</button>
       </div>
     </div>

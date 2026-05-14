@@ -8,7 +8,7 @@ export function DripMenu() {
   return (
     <section id="menu" className="container py-16 md:py-24">
       <div className="max-w-2xl">
-        <p className="text-sm uppercase tracking-widest text-terracotta">The menu</p>
+        <p className="text-sm uppercase tracking-widest text-terracotta-deep">The menu</p>
         <h2 className="mt-2">IV drips for energy, immunity, recovery and glow.</h2>
         <p className="mt-4 text-muted">Every drip is prescribed after a free consultation. Prices are per session — bundles available on request.</p>
       </div>
@@ -24,7 +24,7 @@ export function DripMenu() {
           {boosters.map((d) => (
             <div key={d.id} className="rounded-xl bg-cream-surface border border-sage/15 p-4 flex items-baseline justify-between">
               <span className="text-ink">{d.name.replace(' Booster Shot', '')}</span>
-              <span className="text-terracotta font-medium">{d.priceLabel}</span>
+              <span className="text-terracotta-deep font-medium">{d.priceLabel}</span>
             </div>
           ))}
         </div>

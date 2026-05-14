@@ -17,7 +17,7 @@ const config: Config = {
           deep: '#8E4F3A',
         },
         ink: '#1F2A22',
-        muted: '#6B7268',
+        muted: '#5C6359',
       },
       fontFamily: {
         sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],

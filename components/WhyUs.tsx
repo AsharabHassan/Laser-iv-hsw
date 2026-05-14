@@ -10,7 +10,7 @@ export function WhyUs() {
       <div className="container grid md:grid-cols-3 gap-8">
         {items.map((it) => (
           <div key={it.title}>
-            <h3 className="text-sage">{it.title}</h3>
+            <p className="font-serif text-xl text-sage">{it.title}</p>
             <p className="mt-2 text-muted">{it.body}</p>
           </div>
         ))}
