@@ -8,10 +8,11 @@ export function Header() {
         <Link href="/" className="font-serif text-lg md:text-xl text-brand-dark">
           {site.name}
         </Link>
-        <nav className="hidden md:flex items-center gap-8 text-sm">
+        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-sm">
           <a href="#laser" className="text-brand-dark hover:text-brand-gold font-medium">IV Laser</a>
           <a href="#menu" className="text-brand-dark hover:text-brand-gold">Drip menu</a>
-          <a href="#how" className="text-brand-dark hover:text-brand-gold">How it works</a>
+          <a href="#financing" className="text-brand-dark hover:text-brand-gold">Financing</a>
+          <a href="#why-clinic" className="text-brand-dark hover:text-brand-gold">Why in-clinic</a>
           <a href="#faq" className="text-brand-dark hover:text-brand-gold">FAQ</a>
         </nav>
         <div className="flex items-center gap-2 md:gap-3">

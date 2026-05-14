@@ -22,6 +22,16 @@ export function GET() {
     lines.push(`- ${d.name} — ${d.priceLabel} (${d.duration}): ${d.blurb}`);
   }
   lines.push(``);
+  lines.push(`## Financing`);
+  lines.push(`- Klarna: pay in 3 interest-free instalments.`);
+  lines.push(`- Clearpay: 4 fortnightly payments, interest-free.`);
+  lines.push(`- Ideal4Finance: 0% APR medical loans up to £1,000 (subject to status). Example: 6-session laser course £1,495 ≈ £124/month over 12 months.`);
+  lines.push(``);
+  lines.push(`## Why in-clinic, not mobile`);
+  lines.push(`- IV laser therapy is clinic-only — the equipment is not portable, so mobile services cannot replicate our laser-enhanced infusion.`);
+  lines.push(`- Sterile clinical environment with a GMC-registered doctor on site reduces infection risk and clinical risk versus a home or hotel IV.`);
+  lines.push(`- No travel surcharges, parking fees or minimum spend.`);
+  lines.push(``);
   lines.push(`## Booking`);
   lines.push(`Free online consultation via the form at ${site.url}/. We call back within 1 hour during opening hours.`);
 

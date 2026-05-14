@@ -3,6 +3,8 @@ import { Hero } from '@/components/Hero';
 import { WhyUs } from '@/components/WhyUs';
 import { DripMenu } from '@/components/DripMenu';
 import { LaserSection } from '@/components/LaserSection';
+import { InClinicVsMobile } from '@/components/InClinicVsMobile';
+import { Financing } from '@/components/Financing';
 import { HowItWorks } from '@/components/HowItWorks';
 import { Testimonials } from '@/components/Testimonials';
 import { Faq } from '@/components/Faq';
@@ -30,6 +32,8 @@ export default function Page() {
         <WhyUs />
         <LaserSection />
         <DripMenu />
+        <Financing />
+        <InClinicVsMobile />
         <HowItWorks />
         <Testimonials />
         <Faq />

@@ -38,8 +38,12 @@ export const faq: FaqItem[] = [
     a: 'Many patients report feeling more energised, hydrated or focused the same day. Concerns like chronic fatigue or skin quality typically respond best to a short course rather than a single visit.',
   },
   {
-    q: 'How do I pay?',
-    a: 'We accept all major cards in clinic. Payment is taken after your treatment.',
+    q: 'How do I pay? Do you offer finance?',
+    a: 'We accept all major cards in clinic, plus three interest-free finance options at checkout: Klarna (pay in 3), Clearpay (4 fortnightly payments) and Ideal4Finance (0% APR medical loans up to £1,000, subject to status). A 6-session laser course at £1,495 works out to around £124/month over 12 months with Ideal4Finance.',
+  },
+  {
+    q: 'Do you do mobile or at-home IV drips?',
+    a: 'No — we are a clinic-only service. IV laser therapy requires medical-grade equipment that simply cannot be delivered to your home, and a sterile clinical environment with a doctor on site is materially safer for any IV infusion. Our headline price is also the price you pay: no travel surcharges, no parking fees.',
   },
   {
     q: 'Can I bring a friend?',
