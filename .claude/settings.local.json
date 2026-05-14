@@ -4,7 +4,27 @@
       "Bash(npx tsc *)",
       "Bash(npm run *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(dir D:\\\\May Project\\\\iv laser therpay *)",
+      "Bash(npx playwright *)",
+      "Bash(echo \"Dev server started in background, PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(npm start *)",
+      "Bash(Start-Sleep -Seconds 5)",
+      "Bash(Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 5)",
+      "Bash(Select-Object -ExpandProperty StatusCode)",
+      "PowerShell(Start-Sleep -Seconds 3; Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 10 | Select-Object -ExpandProperty StatusCode)",
+      "Bash(node -e ' *)",
+      "PowerShell(Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 5 | Select-Object StatusCode, StatusDescription)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(cd \"D:\\\\May Project\\\\iv laser therpay\"; $proc = Start-Process -FilePath \"cmd.exe\" -ArgumentList \"/c\", \"npm start\" -WorkingDirectory \"D:\\\\May Project\\\\iv laser therpay\" -PassThru -WindowStyle Hidden; Write-Host \"PID: $\\($proc.Id\\)\"; Start-Sleep -Seconds 6; $response = Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing -TimeoutSec 10 -ErrorAction SilentlyContinue; Write-Host \"Status: $\\($response.StatusCode\\)\")",
+      "Bash(node *)",
+      "Bash(npx lighthouse@latest http://localhost:3000 --form-factor=mobile --output=json --output-path=./lighthouse-mobile-v2 --chrome-flags=\"--headless --no-sandbox --disable-gpu\")",
+      "Bash(npx lighthouse@latest http://localhost:3000 --form-factor=mobile --output=json --output-path=./lighthouse-mobile-v3 --chrome-flags=\"--headless --no-sandbox --disable-gpu\")",
+      "Bash(npx lighthouse@latest http://localhost:3000 --preset=desktop --output=json --output-path=./lighthouse-desktop-v2 --chrome-flags=\"--headless --no-sandbox --disable-gpu\")",
+      "Bash(git *)",
+      "Bash(npx vitest *)",
+      "Bash(npm test *)"
     ]
   }
 }

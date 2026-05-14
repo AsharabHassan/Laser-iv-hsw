@@ -2,6 +2,7 @@
 
 import { useRef, useState, useTransition } from 'react';
 import { submitLead, type LeadSource } from '@/app/actions/submit-lead';
+import { site } from '@/lib/content/site';
 
 type Props = { variant?: 'hero' | 'cta'; id?: string };
 
@@ -102,7 +103,16 @@ export function LeadForm({ variant = 'hero', id = 'lead-form' }: Props) {
           {pending ? 'Sending…' : 'Book Free Consultation'}
         </button>
         {state === 'error' && errorMsg && (
-          <p role="alert" className="text-sm text-terracotta-deep">{errorMsg}</p>
+          <div role="alert" className="text-sm text-terracotta-deep">
+            <p>{errorMsg}</p>
+            <p className="mt-1">
+              Call us directly on{' '}
+              <a href={`tel:${site.phoneE164}`} className="font-medium underline underline-offset-4">
+                {site.phoneDisplay}
+              </a>
+              .
+            </p>
+          </div>
         )}
         <p className="text-xs text-muted text-center">We'll call you back within 1 hour during opening hours. No spam, no obligation.</p>
       </div>
